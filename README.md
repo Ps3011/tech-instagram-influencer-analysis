@@ -1,4 +1,5 @@
 # tech-instagram-influencer-analysis
+
 # Tech Instagram Influencer Analysis
 
 SQL and Power BI analysis of a tech Instagram influencer account (January to September 2023), built for the CodeBasics Virtual Internship.
@@ -55,6 +56,24 @@ Coverage: 273 days, 273 posts, 4 post types (Reel, Image, Video, Carousel), 6 ca
 | 9 | Top 3 follower days per month | `ROW_NUMBER()` |
 | 10 | Total shares by post type for a given week | Stored procedure |
 
+## SQL output screenshots
+
+Screenshots of the MySQL output for every question are in the [`sql_output_screenshots`](sql_output_screenshots) folder.
+
+| # | Question | Screenshot |
+|---|---|---|
+| Setup | Tables in `gdb0120` | [00_show_tables.png](sql_output_screenshots/00_show_tables.png) |
+| 1 | Unique post types | [Q1_unique_post_types.png](sql_output_screenshots/Q1_unique_post_types.png) |
+| 2 | Highest and lowest impressions | [Q2_impressions_per_post_type.png](sql_output_screenshots/Q2_impressions_per_post_type.png) |
+| 3 | Weekend posts, March and April | [Q3_weekend_posts_mar_apr.png](sql_output_screenshots/Q3_weekend_posts_mar_apr.png) |
+| 4 | Monthly account statistics | [Q4_monthly_account_stats.png](sql_output_screenshots/Q4_monthly_account_stats.png) |
+| 5 | July likes per category (CTE) | [Q5_july_likes_by_category.png](sql_output_screenshots/Q5_july_likes_by_category.png) |
+| 6 | Categories per month | [Q6_categories_per_month.png](sql_output_screenshots/Q6_categories_per_month.png) |
+| 7 | Reach percentage by post type | [Q7_reach_percentage.png](sql_output_screenshots/Q7_reach_percentage.png) |
+| 8 | Quarter-wise comments and saves | [Query](sql_output_screenshots/Q8_part1_quarterly_comments_saves.png), [Result](sql_output_screenshots/Q8_part2_result.png) |
+| 9 | Top 3 follower days per month | [Query](sql_output_screenshots/Q9_part1_top3_follower_days.png), [Jan to Jul](sql_output_screenshots/Q9_part2_result_jan_jul.png), [Jul to Sep](sql_output_screenshots/Q9_part3_result_jul_sep.png) |
+| 10 | Stored procedure for weekly shares | [Procedure](sql_output_screenshots/Q10_part1_create_procedure.png), [Call for W5](sql_output_screenshots/Q10_part2_call_result_W5.png) |
+
 ## Power BI dashboard
 
 The dashboard has KPI cards, followers by month, reach share by post type, July likes by category, saves by category and quarter, and a top 3 follower days table. Month and post type slicers filter the charts. The "Likes by Category" chart is fixed to July, as in question 5.
@@ -68,6 +87,7 @@ The dashboard has KPI cards, followers by month, reach share by post type, July 
 | `Instagram_Analysis_Presentation.pptx` | Business presentation |
 | `instagram_analysis.pbix` | Power BI dashboard |
 | `Instagram_Dashboard.pdf` | Dashboard export |
+| `sql_output_screenshots/` | Screenshots of the output of every SQL query |
 
 ## How to run
 
@@ -79,4 +99,5 @@ The dashboard has KPI cards, followers by month, reach share by post type, July 
 
 Priyanka Singh
 [LinkedIn](https://linkedin.com/in/priyankasingh-data) | [GitHub](https://github.com/Ps3011github)
+
 
